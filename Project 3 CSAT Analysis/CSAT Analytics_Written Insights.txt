@@ -1,0 +1,33 @@
+PRDA – 02: CSAT Analytics — Written Insights
+
+
+
+• Billing questions are the biggest call driver: Out of 32,941 total calls, roughly 23,000 (about 70%) are about billing questions, while payments (~5,000) and service outages (~5,000) make up a much smaller share.
+
+
+
+• Overall satisfaction is low and calls take a long time: The average call lasts 25.02 minutes, and the average customer satisfaction (CSAT) score across all calls is just 2.07 out of 5.
+
+
+
+• More than a third of calls miss target response times: While 20,600 calls (62.5%) were handled within SLA targets, 12,300 calls fell outside target speed (8,100 below SLA and 4,200 above SLA), which adds to customer frustration.
+
+
+
+• Digital channels already handle nearly half of all contacts: Phone calls lead at 32.3% (10,640 calls), but Web (25.06%) and Chatbot (22.68%) together handle 47.74% of all traffic, showing customers are willing to use self-service tools.
+
+
+
+• Negative mood appears across every channel: Unhappy (Negative and Very Negative) calls outnumber happy calls in Phone, Chatbot, Email, and Web—especially in the Call-Center channel, which recorded 5,600 negative/very negative calls versus 2,300 positive calls.
+
+
+
+• Call center workload is heavily unbalanced: Two hubs handle 75% of all volume—Los Angeles/CA (13,700 calls) and Baltimore/MD (11,000 calls)—while Chicago/IL (5,400) and Denver/CO (2,800) handle much lighter loads.
+
+
+
+• Four states generate over a third of national call volume: California (3,600) and Texas (3,600) tie for the highest call volume, followed by Florida (2,800) and New York (1,800), accounting for 36% of all calls combined.
+
+
+
+• Daily call volume stays steady through October: Call counts remain consistent between 1,045 and 1,170 calls per day, making daily staffing demand predictable.
